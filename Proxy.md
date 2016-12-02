@@ -1,4 +1,4 @@
-# Proxy konfigurieren und auslesen über GUI
+# Proxy Konfiguration mit GUI
 
 ## Windows XP
 Ort: Systemsteuerung > Internetoptionen ("Eigenschaften von Internet") > Verbindungen > LAN-Einstellungen > Proxyserver > Erweitert
